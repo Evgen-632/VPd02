@@ -1,0 +1,6 @@
+.venv/
+**pycache**/
+*.pyc
+.idea/
+.vscode/
+currency_rate.json
